@@ -31,17 +31,18 @@ Partial Class Form1
         TGuardar = New Button()
         TEliminar = New Button()
         GroupBox1 = New GroupBox()
+        CheckVisa = New CheckBox()
+        CheckMastercard = New CheckBox()
+        CheckNaranja = New CheckBox()
+        LTargetaCred = New Label()
         TTelefono = New TextBox()
         Label1 = New Label()
         TNombre = New TextBox()
         LNombre = New Label()
-        LTargetaCred = New Label()
-        CheckNaranja = New CheckBox()
-        CheckMastercard = New CheckBox()
-        CheckVisa = New CheckBox()
         PictureBox1 = New PictureBox()
         BVaron = New RadioButton()
         BMujer = New RadioButton()
+        Button1 = New Button()
         GroupBox1.SuspendLayout()
         CType(PictureBox1, ComponentModel.ISupportInitialize).BeginInit()
         SuspendLayout()
@@ -99,7 +100,9 @@ Partial Class Form1
         ' 
         ' TGuardar
         ' 
-        TGuardar.Location = New Point(44, 371)
+        TGuardar.Image = My.Resources.Resources.guardar1
+        TGuardar.ImageAlign = ContentAlignment.MiddleLeft
+        TGuardar.Location = New Point(12, 371)
         TGuardar.Name = "TGuardar"
         TGuardar.Size = New Size(140, 65)
         TGuardar.TabIndex = 8
@@ -109,8 +112,9 @@ Partial Class Form1
         ' 
         ' TEliminar
         ' 
+        TEliminar.Image = My.Resources.Resources.Eliminar
         TEliminar.ImageAlign = ContentAlignment.MiddleLeft
-        TEliminar.Location = New Point(242, 371)
+        TEliminar.Location = New Point(171, 371)
         TEliminar.Name = "TEliminar"
         TEliminar.Size = New Size(140, 65)
         TEliminar.TabIndex = 9
@@ -140,6 +144,45 @@ Partial Class Form1
         GroupBox1.Size = New Size(270, 323)
         GroupBox1.TabIndex = 10
         GroupBox1.TabStop = False
+        ' 
+        ' CheckVisa
+        ' 
+        CheckVisa.AutoSize = True
+        CheckVisa.Location = New Point(141, 296)
+        CheckVisa.Name = "CheckVisa"
+        CheckVisa.Size = New Size(47, 19)
+        CheckVisa.TabIndex = 13
+        CheckVisa.Text = "Visa"
+        CheckVisa.UseVisualStyleBackColor = True
+        ' 
+        ' CheckMastercard
+        ' 
+        CheckMastercard.AutoSize = True
+        CheckMastercard.Location = New Point(141, 271)
+        CheckMastercard.Name = "CheckMastercard"
+        CheckMastercard.Size = New Size(85, 19)
+        CheckMastercard.TabIndex = 12
+        CheckMastercard.Text = "Mastercard"
+        CheckMastercard.UseVisualStyleBackColor = True
+        ' 
+        ' CheckNaranja
+        ' 
+        CheckNaranja.AutoSize = True
+        CheckNaranja.Location = New Point(141, 246)
+        CheckNaranja.Name = "CheckNaranja"
+        CheckNaranja.Size = New Size(67, 19)
+        CheckNaranja.TabIndex = 11
+        CheckNaranja.Text = "Naranja"
+        CheckNaranja.UseVisualStyleBackColor = True
+        ' 
+        ' LTargetaCred
+        ' 
+        LTargetaCred.AutoSize = True
+        LTargetaCred.Location = New Point(22, 246)
+        LTargetaCred.Name = "LTargetaCred"
+        LTargetaCred.Size = New Size(107, 15)
+        LTargetaCred.TabIndex = 10
+        LTargetaCred.Text = "Tarjeta de Créditos:"
         ' 
         ' TTelefono
         ' 
@@ -173,45 +216,6 @@ Partial Class Form1
         LNombre.TabIndex = 2
         LNombre.Text = "Nombre:"
         ' 
-        ' LTargetaCred
-        ' 
-        LTargetaCred.AutoSize = True
-        LTargetaCred.Location = New Point(22, 246)
-        LTargetaCred.Name = "LTargetaCred"
-        LTargetaCred.Size = New Size(107, 15)
-        LTargetaCred.TabIndex = 10
-        LTargetaCred.Text = "Tarjeta de Créditos:"
-        ' 
-        ' CheckNaranja
-        ' 
-        CheckNaranja.AutoSize = True
-        CheckNaranja.Location = New Point(141, 246)
-        CheckNaranja.Name = "CheckNaranja"
-        CheckNaranja.Size = New Size(67, 19)
-        CheckNaranja.TabIndex = 11
-        CheckNaranja.Text = "Naranja"
-        CheckNaranja.UseVisualStyleBackColor = True
-        ' 
-        ' CheckMastercard
-        ' 
-        CheckMastercard.AutoSize = True
-        CheckMastercard.Location = New Point(141, 271)
-        CheckMastercard.Name = "CheckMastercard"
-        CheckMastercard.Size = New Size(85, 19)
-        CheckMastercard.TabIndex = 12
-        CheckMastercard.Text = "Mastercard"
-        CheckMastercard.UseVisualStyleBackColor = True
-        ' 
-        ' CheckVisa
-        ' 
-        CheckVisa.AutoSize = True
-        CheckVisa.Location = New Point(141, 296)
-        CheckVisa.Name = "CheckVisa"
-        CheckVisa.Size = New Size(47, 19)
-        CheckVisa.TabIndex = 13
-        CheckVisa.Text = "Visa"
-        CheckVisa.UseVisualStyleBackColor = True
-        ' 
         ' PictureBox1
         ' 
         PictureBox1.Location = New Point(300, 22)
@@ -243,11 +247,24 @@ Partial Class Form1
         BMujer.Text = "Mujer"
         BMujer.UseVisualStyleBackColor = True
         ' 
+        ' Button1
+        ' 
+        Button1.Image = My.Resources.Resources.Salir
+        Button1.ImageAlign = ContentAlignment.MiddleLeft
+        Button1.Location = New Point(360, 371)
+        Button1.Name = "Button1"
+        Button1.Size = New Size(140, 65)
+        Button1.TabIndex = 14
+        Button1.Text = "SALIR"
+        Button1.TextAlign = ContentAlignment.MiddleRight
+        Button1.UseVisualStyleBackColor = True
+        ' 
         ' Form1
         ' 
         AutoScaleDimensions = New SizeF(7.0F, 15.0F)
         AutoScaleMode = AutoScaleMode.Font
         ClientSize = New Size(530, 553)
+        Controls.Add(Button1)
         Controls.Add(BMujer)
         Controls.Add(BVaron)
         Controls.Add(PictureBox1)
@@ -255,6 +272,7 @@ Partial Class Form1
         Controls.Add(GroupBox1)
         Controls.Add(TGuardar)
         Name = "Form1"
+        RightToLeftLayout = True
         Text = "Pequeño Formulario"
         GroupBox1.ResumeLayout(False)
         GroupBox1.PerformLayout()
@@ -283,5 +301,6 @@ Partial Class Form1
     Friend WithEvents PictureBox1 As PictureBox
     Friend WithEvents BVaron As RadioButton
     Friend WithEvents BMujer As RadioButton
+    Friend WithEvents Button1 As Button
 
 End Class
