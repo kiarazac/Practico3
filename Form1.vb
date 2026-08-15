@@ -28,10 +28,18 @@
         LModificar.Text = TApellido.Text & ", " & TNombre.Text
 
         ' Paso 7: Se verifica que los campos no estén incompletos usando OR
-        If TDni.Text = "" Or TApellido.Text = "" Or TNombre.Text = "" Then
+        If TDni.Text = "" Or TApellido.Text = "" Or TNombre.Text = "" Or TTelefono.Text = "" Then
             ' Muestra mensaje crítico
             MsgBox("Debe Completar todos los campos", MsgBoxStyle.Critical, "Error")
             Return ' Detiene la ejecución si falta un dato
+        End If
+
+        ' NUEVA VALIDACIÓN: Se verifica que al menos un CheckBox esté tildado
+        ' (Asegúrate de que estos nombres coincidan con los de tus CheckBox)
+        If CheckNaranja.Checked = False And CheckMastercard.Checked = False And CheckVisa.Checked = False Then
+            ' Muestra mensaje crítico específico para las tarjetas
+            MsgBox("Debe seleccionar al menos una Tarjeta de Crédito", MsgBoxStyle.Critical, "Error")
+            Return ' Detiene la ejecución si ninguna tarjeta está seleccionada
         End If
 
         ' Paso 8 y 9: Variable ask tipo MsgBoxResult y mensaje de consulta con focus en "SI" (por defecto)
@@ -58,6 +66,10 @@
             TDni.Clear()
             TApellido.Clear()
             TNombre.Clear()
+            TTelefono.Clear()
+            CheckMastercard.Checked = False
+            CheckVisa.Checked = False
+            CheckNaranja.Checked = False
             LModificar.Text = ""
         End If
         ' Si se presionó la opción "No", el flujo termina y no sucede nada.
