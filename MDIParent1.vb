@@ -3,15 +3,13 @@
 Public Class MDIParent1
 
     Private Sub ShowNewForm(ByVal sender As Object, ByVal e As EventArgs) Handles NewToolStripMenuItem.Click, NewToolStripButton.Click, NewWindowToolStripMenuItem.Click
-        ' Cree una nueva instancia del formulario secundario.
-        Dim ChildForm As New System.Windows.Forms.Form
-        ' Conviértalo en un elemento secundario de este formulario MDI antes de mostrarlo.
-        ChildForm.MdiParent = Me
 
-        m_ChildFormNumber += 1
-        ChildForm.Text = "Ventana " & m_ChildFormNumber
+        ' 1. Le indicamos que este formulario principal (MDI) va a contener al pequeño formulario
+        Form1.MdiParent = Me
 
-        ChildForm.Show()
+        ' 2. Cumplimos con el Punto 10 usando la instrucción .Show()
+        Form1.Show()
+
     End Sub
 
     Private Sub OpenFile(ByVal sender As Object, ByVal e As EventArgs) Handles OpenToolStripMenuItem.Click, OpenToolStripButton.Click
@@ -85,4 +83,7 @@ Public Class MDIParent1
 
     Private m_ChildFormNumber As Integer
 
+    Private Sub MDIParent1_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+
+    End Sub
 End Class
