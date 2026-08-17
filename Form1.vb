@@ -78,4 +78,17 @@
     Private Sub BSalir_Click(sender As Object, e As EventArgs) Handles BSalir.Click
         Me.Close()
     End Sub
+    Private Sub BVaron_CheckedChanged(sender As Object, e As EventArgs) Handles BVaron.CheckedChanged
+
+        ' Verificamos si el RadioButton del Varon está seleccionado
+        If BVaron.Checked = True Then
+            ' Si es varón, mostramos el icono del varón
+            PictureBox1.BackgroundImage = My.Resources.varon
+        ElseIf BMujer.Checked = True Then
+            ' Si no está seleccionado (es decir, se marcó "Mujer"), mostramos el icono de la mujer
+            PictureBox1.BackgroundImage = My.Resources.mujer
+        End If
+
+    End Sub
+
 End Class

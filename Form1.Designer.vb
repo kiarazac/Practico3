@@ -220,7 +220,7 @@ Partial Class Form1
         ' 
         PictureBox1.Location = New Point(300, 22)
         PictureBox1.Name = "PictureBox1"
-        PictureBox1.Size = New Size(200, 203)
+        PictureBox1.Size = New Size(260, 260)
         PictureBox1.TabIndex = 11
         PictureBox1.TabStop = False
         ' 
@@ -229,7 +229,7 @@ Partial Class Form1
         BVaron.AutoSize = True
         BVaron.Checked = True
         BVaron.ForeColor = SystemColors.ActiveCaptionText
-        BVaron.Location = New Point(421, 245)
+        BVaron.Location = New Point(445, 317)
         BVaron.Name = "BVaron"
         BVaron.Size = New Size(55, 19)
         BVaron.TabIndex = 12
@@ -240,7 +240,7 @@ Partial Class Form1
         ' BMujer
         ' 
         BMujer.AutoSize = True
-        BMujer.Location = New Point(327, 245)
+        BMujer.Location = New Point(360, 317)
         BMujer.Name = "BMujer"
         BMujer.Size = New Size(56, 19)
         BMujer.TabIndex = 13
@@ -263,7 +263,7 @@ Partial Class Form1
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(530, 553)
+        ClientSize = New Size(584, 553)
         Controls.Add(BSalir)
         Controls.Add(BMujer)
         Controls.Add(BVaron)
