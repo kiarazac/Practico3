@@ -42,7 +42,7 @@ Partial Class Form1
         PictureBox1 = New PictureBox()
         BVaron = New RadioButton()
         BMujer = New RadioButton()
-        Button1 = New Button()
+        BSalir = New Button()
         GroupBox1.SuspendLayout()
         CType(PictureBox1, ComponentModel.ISupportInitialize).BeginInit()
         SuspendLayout()
@@ -247,24 +247,24 @@ Partial Class Form1
         BMujer.Text = "Mujer"
         BMujer.UseVisualStyleBackColor = True
         ' 
-        ' Button1
+        ' BSalir
         ' 
-        Button1.Image = My.Resources.Resources.Salir
-        Button1.ImageAlign = ContentAlignment.MiddleLeft
-        Button1.Location = New Point(360, 371)
-        Button1.Name = "Button1"
-        Button1.Size = New Size(140, 65)
-        Button1.TabIndex = 14
-        Button1.Text = "SALIR"
-        Button1.TextAlign = ContentAlignment.MiddleRight
-        Button1.UseVisualStyleBackColor = True
+        BSalir.Image = My.Resources.Resources.Salir
+        BSalir.ImageAlign = ContentAlignment.MiddleLeft
+        BSalir.Location = New Point(360, 371)
+        BSalir.Name = "BSalir"
+        BSalir.Size = New Size(140, 65)
+        BSalir.TabIndex = 14
+        BSalir.Text = "SALIR"
+        BSalir.TextAlign = ContentAlignment.MiddleRight
+        BSalir.UseVisualStyleBackColor = True
         ' 
         ' Form1
         ' 
-        AutoScaleDimensions = New SizeF(7.0F, 15.0F)
+        AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
         ClientSize = New Size(530, 553)
-        Controls.Add(Button1)
+        Controls.Add(BSalir)
         Controls.Add(BMujer)
         Controls.Add(BVaron)
         Controls.Add(PictureBox1)
@@ -301,6 +301,6 @@ Partial Class Form1
     Friend WithEvents PictureBox1 As PictureBox
     Friend WithEvents BVaron As RadioButton
     Friend WithEvents BMujer As RadioButton
-    Friend WithEvents Button1 As Button
+    Friend WithEvents BSalir As Button
 
 End Class
